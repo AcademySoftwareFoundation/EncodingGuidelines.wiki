@@ -1,16 +1,16 @@
 ## 10/29/2023 - Release 2
-   * Add HEVC Page
-   * Add H264 Revamp
-   * Add MJPEG
-   * Add Prores update
-   * Add VP9 Page
-   * Add AV1 page
-   * Add DNxHD page
-   * Added page for other ffmpeg filters
+   * Add [HEVC Page](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHevc.html)
+   * Add [H264 Revamp](https://academysoftwarefoundation.github.io/EncodingGuidelines/Encodeh264.html)
+   * Add [MJPEG page](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeMJPEG.html)
+   * Add [Prores update](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeProres.html)
+   * Add [VP9 Page](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeVP9.html)
+   * Add [AV1 page](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeAv1.html)
+   * Added page for other [ffmpeg filters](https://academysoftwarefoundation.github.io/EncodingGuidelines/OtherFfmpegArgs.html)
+   * Adding page that describes [Frame sequences](https://academysoftwarefoundation.github.io/EncodingGuidelines/FfmpegInputs.html).
    * Added a testing mode using idiff
    * Updated test charts to 16bit.
    * Update to ffmpeg 6
-   * Create PQ Test media
+   * [HLG and PQ HDR creation](https://academysoftwarefoundation.github.io/EncodingGuidelines/enctests/HDR_Encoding.html)
    * HDR media creation
 
 
