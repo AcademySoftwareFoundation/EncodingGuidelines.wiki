@@ -1,3 +1,6 @@
+## 3/3/2023
+   * Added DNxHD page (https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeDNXHD.html)
+
 ## 10/29/2023 - Release 2
    * Add [HEVC Page](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHevc.html)
    * Add [H264 Revamp](https://academysoftwarefoundation.github.io/EncodingGuidelines/Encodeh264.html)
