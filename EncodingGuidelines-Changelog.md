@@ -1,4 +1,7 @@
-## 3/3/2023
+## 11/6/2023
+   * Documented the -mov_gamma flag - [#apple-quicktime-gamma-and-bt1886](https://academysoftwarefoundation.github.io/EncodingGuidelines/WebColorPreservation.html#apple-quicktime-gamma-and-bt1886)
+
+## 11/3/2023
    * Added DNxHD page (https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeDNXHD.html)
 
 ## 10/29/2023 - Release 2
