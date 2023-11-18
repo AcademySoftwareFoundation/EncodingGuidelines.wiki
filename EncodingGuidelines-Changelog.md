@@ -1,3 +1,6 @@
+## 11/18/2023
+   * Adding a page describing adding timecode, and also going over [general editorial workflow](https://academysoftwarefoundation.github.io/EncodingGuidelines/EditorialWorkflow.html) (MXF and AAF in particular)
+
 ## 11/6/2023
    * Documented the -mov_gamma flag - [#apple-quicktime-gamma-and-bt1886](https://academysoftwarefoundation.github.io/EncodingGuidelines/WebColorPreservation.html#apple-quicktime-gamma-and-bt1886)
    * Updated HDR docs to include PQ encoding [HDR_Encoding](https://academysoftwarefoundation.github.io/EncodingGuidelines/enctests/HDR_Encoding.html)
