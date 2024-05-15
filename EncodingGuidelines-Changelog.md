@@ -1,3 +1,9 @@
+## 5/15/2024
+   * Adding a page on RGB Encoding - https://academysoftwarefoundation.github.io/EncodingGuidelines/RGBEncoding.html
+   * Adding a page on Bit-depth analysis - https://academysoftwarefoundation.github.io/EncodingGuidelines/enctests/bitDepth/BitDepthComparisons.html - looking at how well different codecs preserve particular luminance values.
+   * Updates to the AV1 docs, fleshing out the libaom codec section -
+   * Reorganised the tests into wedge tests, typically used by the documentation and a regular test section which is a slightly faster set of tests rather than wedges.
+
 ## 11/18/2023
    * Adding a page describing adding timecode, and also going over [general editorial workflow](https://academysoftwarefoundation.github.io/EncodingGuidelines/EditorialWorkflow.html) (MXF and AAF in particular)
 
