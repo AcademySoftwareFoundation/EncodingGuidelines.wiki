@@ -9,7 +9,7 @@
    * Updates to the AV1 docs, fleshing out the libaom codec section -
    * Reorganised the tests into wedge tests, typically used by the documentation and a regular test section which is a slightly faster set of tests rather than wedges.
 
-# 1/14/2024
+## 1/14/2024
    * Adding a page breaking down the sws_flags options - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeSwsScale.html
 
 ## 11/18/2023
