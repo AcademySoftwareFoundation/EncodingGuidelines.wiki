@@ -2,6 +2,7 @@
    * Added HTJ2K Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHTJ2K.html
    * Added OpenAPV Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeOpenAPV.html
    * Added Metadata section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodingMetadata.html
+   * Removed suggestion of using qscale with prores_ks.
 
 ## 7/27/2024
    * Adding a VP8 encoding section: https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeVP8.html
