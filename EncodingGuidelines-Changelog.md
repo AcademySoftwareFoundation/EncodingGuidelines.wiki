@@ -1,3 +1,8 @@
+## 9/6/2025
+   * Added HTJ2K Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHTJ2K.html
+   * Added OpenAPV Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeOpenAPV.html
+   * Added Metadata section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodingMetadata.html
+
 ## 7/27/2024
    * Adding a VP8 encoding section: https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeVP8.html
    * Changing recommendation for libsvtav1 from -preset 9 to -preset 5, to eliminate some artifacts.
