@@ -1,3 +1,10 @@
+## 11/16/2026
+   * Switched to recommending zscale over swscale - see: https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeSwsScale.html#colour-range-accuracy-prefer-zscale-for-range-conversions
+   * Updated ffmpeg command line options based on -colorspace flag change in ffmpeg 7.1. See https://academysoftwarefoundation.github.io/EncodingGuidelines/FFmpegChanges.html
+   * Added Chroma Siting page - https://academysoftwarefoundation.github.io/EncodingGuidelines/ChromaSiting.html
+   * Restructured Intro and Overview for quicker navigation.
+   * Added zscale page: https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeZscale.html
+
 ## 9/6/2025
    * Added HTJ2K Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHTJ2K.html
    * Added OpenAPV Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeOpenAPV.html
