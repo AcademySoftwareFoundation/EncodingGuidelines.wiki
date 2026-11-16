@@ -1,5 +1,5 @@
 ## 11/16/2026
-   * Switched to recommending zscale over swscale - see: https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeSwsScale.html#colour-range-accuracy-prefer-zscale-for-range-conversions thanks to John Juma for reporting it: #120
+   * Switched to recommending zscale over swscale - see: [SwsScale docs](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeSwsScale.html#colour-range-accuracy-prefer-zscale-for-range-conversions) thanks to John Joumaa for reporting it: [120](https://github.com/AcademySoftwareFoundation/EncodingGuidelines/issues/120)
    * Updated ffmpeg command line options based on -colorspace flag change in ffmpeg 7.1. See https://academysoftwarefoundation.github.io/EncodingGuidelines/FFmpegChanges.html
    * Added Chroma Siting page - https://academysoftwarefoundation.github.io/EncodingGuidelines/ChromaSiting.html
    * Restructured Intro and Overview for quicker navigation.
