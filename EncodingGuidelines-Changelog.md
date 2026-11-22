@@ -4,6 +4,7 @@
    * Extensive HDR test page - https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/hdr-metadata-display/hdr-display-tests.html
    * Updated HDR Encoding page - https://academysoftwarefoundation.github.io/EncodingGuidelines/enctests/HDR_Encoding.html
    * New Downscaling guide, why straight resizing is typically wrong - https://academysoftwarefoundation.github.io/EncodingGuidelines/Resizing.html
+   * New Downscaling test page - https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/resize-hdr-compare/resize-hdr.html and https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/resize-compare/resize.html
 
 ## 11/16/2026
    * Switched to recommending zscale over swscale - see: [SwsScale docs](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeSwsScale.html#colour-range-accuracy-prefer-zscale-for-range-conversions) thanks to John Joumaa for reporting it: [120](https://github.com/AcademySoftwareFoundation/EncodingGuidelines/issues/120)
@@ -11,6 +12,7 @@
    * Added Chroma Siting page - https://academysoftwarefoundation.github.io/EncodingGuidelines/ChromaSiting.html
    * Restructured Intro and Overview for quicker navigation.
    * Added zscale page: https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeZscale.html
+   * Added full-range/limited/dithering test page - https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/greyramp-fulltv/fullrange.html
 
 ## 9/6/2025
    * Added HTJ2K Encoding section - https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHTJ2K.html
