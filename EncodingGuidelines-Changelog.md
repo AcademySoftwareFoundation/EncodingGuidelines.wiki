@@ -1,3 +1,10 @@
+## 11/22/2026
+   * Added a test of whether the monitor is a Piecewise sRGB or pure 2.2 - https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/srgb-vs-gamma22/README.html
+   * Revised gamut test - https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/gamuttests/gamut-tags/gamut-test.html
+   * Extensive HDR test page - https://academysoftwarefoundation.github.io/EncodingGuidelines/tests/hdr-metadata-display/hdr-display-tests.html
+   * Updated HDR Encoding page - https://academysoftwarefoundation.github.io/EncodingGuidelines/enctests/HDR_Encoding.html
+   * New Downscaling guide, why straight resizing is typically wrong - https://academysoftwarefoundation.github.io/EncodingGuidelines/Resizing.html
+
 ## 11/16/2026
    * Switched to recommending zscale over swscale - see: [SwsScale docs](https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeSwsScale.html#colour-range-accuracy-prefer-zscale-for-range-conversions) thanks to John Joumaa for reporting it: [120](https://github.com/AcademySoftwareFoundation/EncodingGuidelines/issues/120)
    * Updated ffmpeg command line options based on -colorspace flag change in ffmpeg 7.1. See https://academysoftwarefoundation.github.io/EncodingGuidelines/FFmpegChanges.html
